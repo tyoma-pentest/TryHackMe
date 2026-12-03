@@ -20,7 +20,7 @@ Relevant - это машина на Windows, которая имитирует �
 
 С помощью `nmap` были обнаружены открытые порты, включая 445 (SMB) и 49663 (HTTP IIS). При проверке SMB-шар анонимным доступом была найдена шара `nt4wrksv`:
 
-`smbclient \\\\10.112.130.106\\nt4wrksv` - без пароля.
+`smbclient \\\\10.112.130.106\\nt4wrksv` - без пароля.  
 
 ![Решения](images/201.png)
 
@@ -43,7 +43,7 @@ Relevant - это машина на Windows, которая имитирует �
 Далее я смог прочитать файл `user.txt` и найти первый флаг:
 
 `cd c:\users`  
-`dir`
+`dir`  
 `cd Bob`  
 `dir`  
 `cd Desktop`  
@@ -72,12 +72,12 @@ Relevant - это машина на Windows, которая имитирует �
 
 После получения полного доступа, я продвинулся до пользователя `Administrator`, который был замечен ранее:
 
-`cd C:\`
-`cd \users`
-`cd Administrator`
-`dir`
-`cd Desktop`
-`dir`
-`type root.txt`
+`cd C:\`  
+`cd \users`  
+`cd Administrator`  
+`dir`  
+`cd Desktop`  
+`dir`  
+`type root.txt`  
 
 И все, получаем второй флаг.
